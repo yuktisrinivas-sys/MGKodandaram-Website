@@ -118,6 +118,7 @@
       <li><a href="#videos">Videos</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+    <a class="ask-btn" href="mailto:mgkodandaram@gmail.com" data-ask aria-haspopup="dialog">Ask a Query</a>
     <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
       <span class="bars"><span></span><span></span><span></span></span>
     </button>
@@ -718,17 +719,7 @@
           <span>YouTube</span>
         </a>
       </div>
-      <form class="contact-form" action="https://formsubmit.co/mgkodandaram@gmail.com" method="POST">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_next" value="https://kodandaram.com/">
-        <div class="form-row">
-          <input type="text" name="name" placeholder="Your Name" required>
-          <input type="email" name="email" placeholder="Your Email" required>
-        </div>
-        <input type="text" name="subject" placeholder="Subject">
-        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
-        <button type="submit" class="submit-btn">Send Message</button>
-      </form>
+      <a class="submit-btn contact-ask" href="mailto:mgkodandaram@gmail.com" data-ask aria-haspopup="dialog">Ask a Query</a>
     </div>
   </section>
 
@@ -742,6 +733,27 @@
       <p class="footer-copy">&copy; 2026 All rights reserved. Made with love by family.</p>
     </div>
   </footer>
+
+  <!-- Query pop-up: opened by any element with data-ask, or by visiting index.html#ask -->
+  <dialog class="query-dialog" id="queryDialog" aria-labelledby="queryTitle">
+    <button type="button" class="settings-close query-close" id="queryClose" aria-label="Close">&times;</button>
+    <!-- Paste the Web3Forms access key into data-access-key to have queries emailed
+         directly. While it is empty, Send opens the visitor's own email app instead. -->
+    <form class="contact-form" id="queryForm" action="mailto:mgkodandaram@gmail.com" method="POST" enctype="text/plain"
+          data-email="mgkodandaram@gmail.com" data-access-key="">
+      <h3 class="query-title" id="queryTitle">Send Me a Query</h3>
+      <p class="query-intro">Have a question on GST, training or a consultation? Write to me here.</p>
+      <div class="form-row">
+        <input type="text" name="name" placeholder="Your Name" aria-label="Your name" autocomplete="name" required autofocus>
+        <input type="email" name="email" placeholder="Your Email" aria-label="Your email" autocomplete="email" required>
+      </div>
+      <input type="text" name="subject" placeholder="Subject" aria-label="Subject">
+      <textarea name="message" placeholder="Your Query" aria-label="Your query" rows="5" required></textarea>
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" aria-hidden="true">
+      <button type="submit" class="submit-btn">Send Query</button>
+      <p class="form-status" id="queryStatus" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
 
   <script src="app.js" defer></script>
 </body>

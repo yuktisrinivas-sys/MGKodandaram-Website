@@ -311,6 +311,85 @@
     }, { passive: true });
   }
 
+  /* ---------- Query pop-up ---------- */
+  var queryDialog = document.getElementById('queryDialog');
+  if (queryDialog && queryDialog.showModal) {
+    var openQuery = function () {
+      if (queryDialog.open) return;
+      setNav(false);
+      document.getElementById('queryStatus').textContent = '';
+      queryDialog.showModal();
+      setLock('query', true);
+    };
+    document.querySelectorAll('[data-ask]').forEach(function (el) {
+      el.addEventListener('click', function (e) { e.preventDefault(); openQuery(); });
+    });
+    document.getElementById('queryClose').addEventListener('click', function () { queryDialog.close(); });
+    // Only a press on the backdrop closes it; anything typed is kept for next time.
+    queryDialog.addEventListener('mousedown', function (e) {
+      var r = queryDialog.getBoundingClientRect();
+      if (e.target === queryDialog && (e.clientX < r.left || e.clientX > r.right ||
+          e.clientY < r.top || e.clientY > r.bottom)) queryDialog.close();
+    });
+    queryDialog.addEventListener('close', function () { setLock('query', false); });
+    if (window.location.hash === '#ask') {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+      openQuery();
+    }
+  }
+
+  /* ---------- Query form ---------- */
+  var queryForm = document.getElementById('queryForm');
+  if (queryForm) {
+    var queryStatus = document.getElementById('queryStatus');
+    var queryBtn = queryForm.querySelector('.submit-btn');
+    var mailTo = queryForm.dataset.email;
+
+    queryForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = queryForm.elements;
+      var sender = f.namedItem('name').value.trim();
+      var from = f.namedItem('email').value.trim();
+      var subject = f.namedItem('subject').value.trim() || 'Website query from ' + sender;
+      var message = f.namedItem('message').value.trim();
+      var key = queryForm.dataset.accessKey;
+
+      if (!sender || !message) {
+        queryStatus.textContent = 'Please enter your name and your query.';
+        return;
+      }
+
+      if (!key) {
+        var body = message + '\n\n' + sender + '\n' + from;
+        window.location.href = 'mailto:' + mailTo +
+          '?subject=' + encodeURIComponent(subject) +
+          '&body=' + encodeURIComponent(body.replace(/\r?\n/g, '\r\n'));
+        queryStatus.textContent = 'Your email app should open with your query. Please press Send there. ' +
+          'If it does not open, write to ' + mailTo + '.';
+        return;
+      }
+
+      queryBtn.disabled = true;
+      queryStatus.textContent = 'Sending…';
+      var data = new FormData(queryForm);
+      data.set('access_key', key);
+      data.set('subject', subject);
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: data
+      }).then(function (res) {
+        return res.json().then(function (reply) {
+          if (!res.ok || !reply.success) throw new Error('not sent');
+          queryForm.reset();
+          queryStatus.textContent = 'Thank you. Your query has been sent.';
+        });
+      }).catch(function () {
+        queryStatus.textContent = 'Sorry, your query could not be sent. Please write to ' + mailTo + '.';
+      }).then(function () { queryBtn.disabled = false; });
+    });
+  }
+
   /* ---------- Pointer glow on cards (fine pointers only) ---------- */
   if (!reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     document.querySelectorAll('.career-card, .expertise-card, .stat-card, .book-card').forEach(function (card) {

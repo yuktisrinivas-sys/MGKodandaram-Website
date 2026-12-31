@@ -372,6 +372,16 @@ html[data-splash="1"] .splash {
 .navbar.scrolled .nav-links a.active { color: var(--gold); }
 .navbar.scrolled .nav-links a::after { background: var(--gold); }
 
+/* Always-visible query button in the header */
+.nav-brand { margin-right: auto; }
+.ask-btn {
+  flex: none; margin-left: 14px; padding: 9px 18px;
+  background: var(--btn-grad); color: #fff; border-radius: 8px;
+  font-size: .88rem; font-weight: 600; line-height: 1.5; white-space: nowrap;
+  transition: transform .2s, box-shadow .2s;
+}
+.ask-btn:hover { color: #fff; transform: translateY(-1px); box-shadow: 0 6px 18px var(--btn-glow); }
+
 /* 46px hit area with a 24px glyph inside — comfortable on a phone */
 .nav-toggle {
   display: none; background: none; border: none; cursor: pointer;
@@ -942,6 +952,21 @@ blockquote cite {
   cursor: pointer; transition: all .25s;
 }
 .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 26px var(--btn-glow); }
+.submit-btn:disabled { opacity: .65; cursor: wait; transform: none; box-shadow: none; }
+.query-title { font-size: 1.5rem; text-align: center; margin-bottom: 6px; }
+.query-intro { text-align: center; color: var(--text-2); margin-bottom: 22px; }
+.form-status { margin-top: 14px; text-align: center; color: var(--text-2); overflow-wrap: anywhere; }
+.form-status:empty { display: none; }
+.contact-ask { max-width: 320px; margin: 0 auto; text-align: center; }
+.contact-ask:hover { color: #fff; }
+.query-dialog {
+  width: min(620px, calc(100vw - 24px)); max-height: calc(100dvh - 24px);
+  margin: auto; padding: 30px 28px; overflow-y: auto;
+  background: var(--bg-alt); color: var(--text);
+  border: 1px solid var(--rule); border-radius: var(--radius); box-shadow: var(--shadow-lg);
+}
+.query-dialog::backdrop { background: rgba(4, 10, 18, .62); }
+.query-close { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; }
 
 /* ===== Footer ===== */
 .footer {
@@ -1035,6 +1060,16 @@ body.dark-mode .footer { background: linear-gradient(180deg, #060c15 0%, #04090f
   .gallery-item.wide { grid-column: span 2; grid-row: span 2; }
 }
 
+/* Tablets: tighten the menu so it and the query button share one row */
+@media (min-width: 769px) and (max-width: 1080px) {
+  .navbar, .navbar.scrolled { padding-left: 18px; padding-right: 18px; }
+  .nav-brand { font-size: 1rem; }
+  .nav-links { gap: 0; }
+  .nav-links a { font-size: .74rem; padding: 7px 4px; }
+  .nav-links li:first-child { display: none; }
+  .ask-btn { margin-left: 8px; padding: 8px 12px; font-size: .8rem; }
+}
+
 @media (max-width: 768px) {
   /* A larger root scale lifts every rem-based size together, so captions,
      labels and meta text stay legible on a handset without the layout
@@ -1089,7 +1124,12 @@ body.dark-mode .footer { background: linear-gradient(180deg, #060c15 0%, #04090f
     background: var(--gold-lt); border-radius: 2px;
   }
   .navbar { padding: 14px 20px; }
-  .navbar.scrolled { padding: 12px 20px; }
+  /* A backdrop filter here would trap the fixed menu drawer inside the bar */
+  .navbar.scrolled { padding: 12px 20px; backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .nav-brand { font-size: min(1.15rem, 4.5vw); }
+  .nav-toggle { flex: none; }
+  .ask-btn { margin: 0 4px 0 8px; padding: 10px 13px; font-size: .8rem; }
+  .query-dialog { padding: 26px 18px; }
 
   .container { padding: 0 24px; }
   .section { padding: 72px 0; }
