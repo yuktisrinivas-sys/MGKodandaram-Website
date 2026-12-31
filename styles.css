@@ -847,6 +847,27 @@ html[data-splash="1"] .splash {
 }
 .article-item:hover .article-arrow { opacity: 1; transform: translateX(2px); }
 
+/* Guest columns grouped by year */
+.year-group { margin-bottom: 10px; }
+.year-group:last-child { margin-bottom: 0; }
+.year-group summary {
+  display: flex; align-items: center; gap: 12px; min-height: 48px;
+  padding: 10px 20px; cursor: pointer; list-style: none;
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px;
+  transition: border-color .2s;
+}
+.year-group summary::-webkit-details-marker { display: none; }
+.year-group summary:hover { border-color: var(--gold-bright); }
+.year-group summary::after {
+  content: ''; width: 8px; height: 8px; margin-left: auto;
+  border-right: 2px solid var(--gold); border-bottom: 2px solid var(--gold);
+  transform: rotate(45deg); transition: transform .2s;
+}
+.year-group[open] summary::after { transform: rotate(-135deg); }
+.year-name { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 700; }
+.year-count { font-size: .82rem; color: var(--text-3); }
+.year-group .articles-list { padding: 10px 0 14px; }
+
 /* ===== Videos ===== */
 .videos-grid { max-width: 760px; margin: 0 auto; }
 .video-card {
