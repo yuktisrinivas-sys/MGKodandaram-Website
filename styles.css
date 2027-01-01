@@ -108,7 +108,7 @@ figcaption { color: var(--soft); margin-top: 10px; }
 .sanman { margin-top: 2em; padding-top: 1.2em; border-top: 1px solid var(--line); font: 400 1.35rem/1.4 var(--serif); }
 
 /* Books, drawn as a pile lying on a table with spines towards the reader */
-.shelf { display: grid; grid-template-columns: 1fr 260px; gap: clamp(28px, 5vw, 72px); align-items: end; border-bottom: 10px solid var(--ink); }
+.shelf { display: grid; grid-template-columns: 1fr 430px; gap: clamp(20px, 4vw, 56px); align-items: end; border-bottom: 10px solid var(--ink); }
 .stack li {
   display: flex; align-items: center; min-height: 62px; padding: 12px 26px 12px 46px; border-radius: 5px 2px 2px 5px; position: relative;
   font: 600 1.15rem/1.25 var(--serif); color: #fff; width: var(--w); margin-left: var(--x);
@@ -123,7 +123,7 @@ figcaption { color: var(--soft); margin-top: 10px; }
 .stack li:nth-child(5) { --c: #1f5c57; --w: 89%; --x: 6%; }
 .stack li:nth-child(6) { --c: #8a2a38; --w: 94%; --x: 3%; }
 .stack li:nth-child(7) { --c: #3a3f57; --w: 98%; --x: 0%; }
-.cover { width: 100%; }
+.covers { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: end; }
 .releases-title { font-size: 1.7rem; margin: 2.2em 0 .8em; }
 .release { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 4vw, 56px); padding-block: 28px; border-top: 1px solid var(--line); align-items: start; }
 .release .when { margin-top: 0; }
@@ -242,6 +242,7 @@ blockquote { font: italic 400 clamp(1.45rem, 2.5vw, 2rem)/1.35 var(--serif); mar
   .figures dl > div:nth-child(-n+2) { grid-column: span 3; }
   .closing > img { aspect-ratio: 4 / 3; }
   .shelf { grid-template-columns: 1fr 150px; gap: 20px; }
+  .covers { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
   .hero, .awards, .release, .form-row { grid-template-columns: 1fr; }
@@ -252,7 +253,7 @@ blockquote { font: italic 400 clamp(1.45rem, 2.5vw, 2rem)/1.35 var(--serif); mar
   .figures dl > div:last-child { grid-column: span 6; }
   .figures dl > div:last-child dt { max-width: none; }
   .shelf { grid-template-columns: 1fr; }
-  .cover { display: none; }
+  .covers { order: -1; grid-template-columns: 1fr 1fr; }
   .stack li { width: calc(100% - var(--x)); font-size: 1.05rem; padding-right: 14px; }
   .dates > div { grid-template-columns: 1fr; gap: 0; }
   .nav-brand { font-size: min(1.15rem, 4.7vw); }
