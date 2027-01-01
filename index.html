@@ -3,612 +3,459 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>M. G. Kodandaram, IRS — GST Master Trainer | Advocate | Author</title>
-  <meta name="description" content="M. G. Kodandaram, IRS (Retd.) — Assistant Director of NACIN (1981–2018), GST Master Trainer for CBIC, Advocate, Consultant and author of six books on GST law.">
+  <title>M. G. Kodandaram, IRS — Advocate, GST Master Trainer, Author</title>
+  <meta name="description" content="M. G. Kodandaram, IRS (Retd.): Advocate and Consultant, Master Trainer of GST for CBIC, former Assistant Director at NACIN, and author of seven books on GST law.">
   <meta name="author" content="M. G. Kodandaram">
-  <meta name="theme-color" content="#0a1727">
+  <meta name="theme-color" content="#6d1a26">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="M. G. Kodandaram, IRS (Retd.) — GST Master Trainer, Advocate, Author">
-  <meta property="og:description" content="Nearly four decades in the Indian Revenue Service, 3,126 training sessions, 405 published articles, and six books on GST law.">
-  <meta property="og:image" content="images/mgk-blazer-portrait.jpg">
+  <meta property="og:title" content="M. G. Kodandaram, IRS — Advocate, GST Master Trainer, Author">
+  <meta property="og:description" content="M. G. Kodandaram, IRS (Retd.): Advocate and Consultant, Master Trainer of GST for CBIC, former Assistant Director at NACIN, and author of seven books on GST law.">
+  <meta property="og:image" content="https://yuktisrinivas-sys.github.io/MGKodandaram-Website/images/mgk-advocate.jpg">
   <link rel="icon" href="images/mgk-profile.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>
-    /* Applies saved appearance before first paint so the theme never flashes. */
+    /* Applies the saved appearance before first paint so the page never flashes. */
     (function () {
-      try {
-        var t = localStorage.getItem('theme') || 'light';
-        var dark = t === 'dark' || (t === 'auto' &&
-          window.matchMedia('(prefers-color-scheme: dark)').matches);
-        document.documentElement.dataset.theme = t;
-        document.documentElement.dataset.bootDark = dark ? '1' : '0';
-        document.documentElement.dataset.bootAccent = localStorage.getItem('accent') || 'gold';
-        document.documentElement.dataset.bootFont = localStorage.getItem('fontSize') || 'medium';
-        if (!sessionStorage.getItem('splashSeen')) document.documentElement.dataset.splash = '1';
-      } catch (e) {}
+      var d = document.documentElement, t = 'light', s = 'medium';
+      try { t = localStorage.getItem('theme') || t; s = localStorage.getItem('fontSize') || s; } catch (e) {}
+      var dark = t === 'dark' || (t === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      d.classList.toggle('dark', dark);
+      d.dataset.text = s;
     })();
   </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Intro screen -->
-  <div class="splash" id="splash" role="presentation">
-    <div class="splash-inner">
-      <div class="splash-emblem">
-        <svg class="splash-ring" viewBox="0 0 120 120" aria-hidden="true">
-          <circle class="ring-track" cx="60" cy="60" r="54"/>
-          <circle class="ring-draw" cx="60" cy="60" r="54"/>
-        </svg>
-        <span class="splash-monogram">MGK</span>
-      </div>
-      <p class="splash-name">M. G. Kodandaram</p>
-      <p class="splash-sub">Indian Revenue Service &middot; Retd.</p>
-      <p class="splash-motto">Learn, Grow, Succeed</p>
-    </div>
-  </div>
-
-  <div class="scroll-progress" id="scrollProgress"></div>
-  <div class="nav-scrim" id="navScrim"></div>
-
-  <!-- Appearance controls -->
-  <div class="fab-stack">
-    <button class="to-top" id="toTop" aria-label="Back to top">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-    </button>
-    <button class="settings-toggle" id="settingsToggle" aria-label="Appearance settings" aria-expanded="false" aria-controls="settingsPanel">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
-    </button>
-  </div>
-
-  <div class="settings-panel" id="settingsPanel" role="dialog" aria-label="Appearance settings">
-    <div class="settings-head">
-      <h3>Appearance</h3>
-      <button class="settings-close" id="settingsClose" aria-label="Close settings">&times;</button>
-    </div>
-    <div class="setting-group">
-      <label id="lbl-theme">Theme</label>
-      <div class="setting-buttons" role="group" aria-labelledby="lbl-theme">
-        <button class="setting-btn" data-theme="light">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
-          <span>Light</span>
-        </button>
-        <button class="setting-btn" data-theme="dark">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4a7 7 0 1010.5 10.5z"/></svg>
-          <span>Dark</span>
-        </button>
-        <button class="setting-btn" data-theme="auto">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8"/></svg>
-          <span>Auto</span>
-        </button>
-      </div>
-    </div>
-    <div class="setting-group">
-      <label id="lbl-accent">Accent</label>
-      <div class="swatch-row" role="group" aria-labelledby="lbl-accent">
-        <button class="swatch sw-gold" data-accent="gold" aria-label="Antique gold"></button>
-        <button class="swatch sw-royal" data-accent="royal" aria-label="Royal blue"></button>
-        <button class="swatch sw-emerald" data-accent="emerald" aria-label="Emerald"></button>
-        <button class="swatch sw-crimson" data-accent="crimson" aria-label="Crimson"></button>
-      </div>
-    </div>
-    <div class="setting-group">
-      <label id="lbl-size">Text size</label>
-      <div class="setting-buttons" role="group" aria-labelledby="lbl-size">
-        <button class="setting-btn" data-size="small"><span>A</span></button>
-        <button class="setting-btn" data-size="medium"><span>A</span></button>
-        <button class="setting-btn" data-size="large"><span>A</span></button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Navigation -->
-  <nav class="navbar" id="navbar">
+  <header class="navbar" id="navbar">
     <a class="nav-brand" href="#home">M. G. Kodandaram</a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#career">Career</a></li>
-      <li><a href="#achievements">Achievements</a></li>
-      <li><a href="#expertise">Expertise</a></li>
-      <li><a href="#publications">Books</a></li>
-      <li><a href="#articles">Articles</a></li>
-      <li><a href="#videos">Videos</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <a class="ask-btn" href="mailto:mgkodandaram@gmail.com" data-ask aria-haspopup="dialog">Ask a Query</a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#achievements">Awards</a>
+      <a href="#publications">Books</a>
+      <a href="#training">Training</a>
+      <a href="#articles">Articles</a>
+      <a href="#videos">Videos</a>
+      <a href="#gallery">Photos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn ask-btn" href="mailto:mgkodandaram@gmail.com" data-ask aria-haspopup="dialog">Ask a Query</a>
     <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
-      <span class="bars"><span></span><span></span><span></span></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="i-open" d="M4 7h16M4 12h16M4 17h16"/><path class="i-close" d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
-  </nav>
+  </header>
 
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="hero-overlay"></div>
-    <div class="hero-motes" aria-hidden="true">
-      <span></span><span></span><span></span><span></span><span></span>
-      <span></span><span></span><span></span><span></span><span></span>
-    </div>
-    <div class="hero-split">
-      <div class="hero-photo">
-        <img src="images/mgk-blazer-portrait.jpg" alt="M. G. Kodandaram, IRS (Retd.)">
-      </div>
-      <div class="hero-content">
-        <div class="hero-badge">Indian Revenue Service (Retd.)</div>
-        <h1 class="hero-title">M. G. Kodandaram</h1>
-        <p class="hero-tagline">Learn, Grow, Succeed</p>
-        <div class="hero-roles">
-          <span class="role-tag">GST Master Trainer</span>
-          <span class="role-dot">&middot;</span>
-          <span class="role-tag">Advocate &amp; Consultant</span>
-          <span class="role-dot">&middot;</span>
-          <span class="role-tag">Published Author</span>
+  <main id="main">
+    <!-- Introduction -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>M.&nbsp;G.&nbsp;Kodandaram, IRS</h1>
+        <p class="hero-role">Advocate and Consultant</p>
+        <p>Assistant Director (Retd.), Central Board of Indirect Taxes and Customs</p>
+        <p>Master Trainer of GST for CBIC, Government of India</p>
+        <p class="motto">Learn, Grow, Succeed</p>
+        <div class="actions">
+          <a class="btn light" href="mailto:mgkodandaram@gmail.com" data-ask aria-haspopup="dialog">Ask a Query</a>
+          <a class="btn ghost" href="#articles">Read the articles</a>
         </div>
-        <a href="#about" class="hero-btn">Learn More</a>
       </div>
-    </div>
-    <div class="hero-scroll-hint">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
-    </div>
-  </section>
+      <img class="hero-photo" src="images/mgk-advocate.jpg" width="681" height="976" alt="M. G. Kodandaram in an advocate&rsquo;s black coat and white bands">
+    </section>
 
-  <!-- About Section -->
-  <section id="about" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">About</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="about-content">
-        <div class="about-photo">
-          <img src="images/mgk-thumbsup-sm.jpg" alt="M. G. Kodandaram, IRS (Retd.)" loading="lazy" decoding="async">
-        </div>
-        <div class="about-text">
-          <p class="about-lead">
-            M. G. Kodandaram is a retired Indian Revenue Service (IRS) officer who joined the service in 1981
-            and superannuated in 2018, bringing to a close a distinguished career spanning nearly four decades
-            of dedicated service to the nation.
-          </p>
-          <p>
-            During his career, he served as Assistant Director at the National Academy of Customs, Indirect Taxes
-            &amp; Narcotics (NACIN), Bengaluru, contributing to professional training and capacity building in taxation
-            and allied laws.
-          </p>
-          <p>
-            Following his retirement, he continues to contribute as an <strong>Advocate and Consultant</strong>. He is
-            also recognised as a <strong>Master Trainer in GST for the Central Board of Indirect Taxes &amp; Customs
-            (CBIC), Government of India</strong>. As a resource person and faculty, he has been associated with more than
-            <strong>80 training institutes and academies</strong>, training and interacting with thousands of officers,
-            tax professionals, academicians and students on GST and taxation laws, Intellectual Property Rights (IPR),
-            Cyber Laws and Cyber Forensics, and Environmental Laws.
-          </p>
-          <p>
-            A prolific writer, he has authored and published more than <strong>405 articles</strong> in reputed journals
-            and magazines. Since 2012, he has conducted over <strong>3,126 training sessions, lectures and
-            knowledge-sharing programmes</strong> for government authorities, trade and industry bodies, professional
-            organisations and tax practitioners.
-          </p>
-          <p>
-            He is a <strong>Founder Member</strong> of the Foundation of Data Protection Professionals in India (FDPPI)
-            and serves as <strong>Special Director</strong> of the Association of Independent Data Auditors of India
-            (AIDAI). With extensive administrative experience, legal expertise and academic engagement, he continues
-            to contribute to professional education, public policy and India's evolving legal landscape.
-          </p>
-        </div>
-      </div>
-      <div class="stats-row">
-        <div class="stat-card anim">
-          <span class="stat-number" data-count="37" data-suffix="+">37+</span>
-          <span class="stat-label">Years in Government Service</span>
-        </div>
-        <div class="stat-card anim">
-          <span class="stat-number" data-count="3126">3,126</span>
-          <span class="stat-label">Training Sessions Conducted</span>
-        </div>
-        <div class="stat-card anim">
-          <span class="stat-number" data-count="405">405</span>
-          <span class="stat-label">Articles Published</span>
-        </div>
-        <div class="stat-card anim">
-          <span class="stat-number" data-count="80" data-suffix="+">80+</span>
-          <span class="stat-label">Training Institutes</span>
-        </div>
-      </div>
-    </div>
-  </section>
+    <section class="figures" aria-label="Career in figures">
+      <dl class="wrap">
+        <div><dt>years in CBIC, 1981 to 2018</dt><dd>36</dd></div>
+        <div><dt>sessions conducted since 2012-13</dt><dd>3,000+</dd></div>
+        <div><dt>articles in journals and magazines</dt><dd>500+</dd></div>
+        <div><dt>institutes and academies as guest</dt><dd>80+</dd></div>
+        <div><dt>books on GST law</dt><dd>7</dd></div>
+      </dl>
+    </section>
 
-  <!-- Career Section -->
-  <section id="career" class="section alt-bg">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Career &amp; Qualifications</h2>
-        <div class="section-line"></div>
+    <!-- About -->
+    <section id="about" class="band">
+      <div class="wrap about">
+        <div class="prose">
+          <h2>About</h2>
+          <p class="lead">M. G. Kodandaram served the Central Board of Indirect Taxes and Customs (CBIC) from 1981 to 2018, holding key positions across significant formations, including Air Intelligence Officer at Sahar International Airport.</p>
+          <p>He has been a dedicated in-house faculty member at the National Academy of Customs, Indirect Taxes and Narcotics (NACIN) for over 25 years, and a guest resource person at more than 80 training institutes and academies.</p>
+          <p>He has trained thousands of officers in taxation and related laws, written over 500 articles in journals and magazines, and conducted more than 3,000 sessions since 2012-13 for trade bodies, government authorities and tax practitioners.</p>
+          <p>Known for his affable personality and willingness to assist others, he is also an avid reader of Indian scriptures.</p>
+        </div>
+        <figure>
+          <button type="button" class="photo" data-cap="With a volume of the Veda Bhagavan">
+            <img src="images/mgk-veda-bhagavan.jpg" width="1600" height="1065" alt="M. G. Kodandaram holding a volume of the Veda Bhagavan" loading="lazy" decoding="async">
+          </button>
+          <figcaption>With a volume of the Veda Bhagavan</figcaption>
+        </figure>
       </div>
-      <div class="career-grid">
-        <div class="career-card anim">
-          <div class="career-icon">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="14" width="36" height="28" rx="3"/><path d="M16 14 V10 Q16 6 20 6 L28 6 Q32 6 32 10 V14"/><line x1="6" y1="24" x2="42" y2="24"/></svg>
-          </div>
-          <h3>Government Service</h3>
-          <ul>
-            <li>Indian Revenue Service (IRS) Officer</li>
-            <li>Joined the Service in 1981</li>
-            <li>Retired as Assistant Director, National Academy of Customs, Indirect Taxes &amp; Narcotics (NACIN), Bengaluru, in 2018</li>
-            <li>Served as a Master Trainer in GST for the CBIC, Government of India</li>
-            <li>Served as an in-house faculty member at NACIN for over 25 years</li>
-            <li>Served as an Air Intelligence Officer at Sahara International Airport</li>
-            <li>Served in various formations of the CBIC, including Customs, Central Excise, Service Tax, GST, CESTAT and Anti-Smuggling</li>
-          </ul>
-        </div>
-        <div class="career-card anim">
-          <div class="career-icon">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M24 4 L4 18 L24 32 L44 18 Z"/><path d="M12 22 L12 36 L24 42 L36 36 L36 22"/><line x1="44" y1="18" x2="44" y2="36"/></svg>
-          </div>
-          <h3>Education</h3>
-          <ul>
-            <li>B.Sc (Bachelor of Science)</li>
-            <li>LLB (Bachelor of Laws)</li>
-            <li>PG Diploma in Business Administration (St. Joseph&rsquo;s)</li>
-            <li>PG Diploma in IPR Law (NLSIU)</li>
-            <li>PG Diploma in Cyber Law &amp; Cyber Forensics (NLSIU)</li>
-            <li>PG Diploma in National Social Service (NSS)</li>
-          </ul>
-        </div>
-        <div class="career-card anim">
-          <div class="career-icon">
-            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="14" r="8"/><path d="M8 44 C8 32 40 32 40 44"/><path d="M32 10 L38 4 M38 4 L44 10 M38 4 L38 16"/></svg>
-          </div>
-          <h3>Current Roles</h3>
-          <ul>
-            <li>Advocate &amp; Consultant</li>
-            <li>GST Master Trainer for CBIC, Government of India</li>
+
+      <div class="wrap record" id="career">
+        <div class="record-main">
+          <h3>Current roles and memberships</h3>
+          <ul class="ruled">
+            <li>Guest Faculty, National Academy of Customs, Indirect Taxes and Narcotics (NACIN)</li>
             <li>Member, State GST Committee, Federation of Karnataka Chambers of Commerce &amp; Industry (FKCCI)</li>
             <li>Member, Expert Group on GST, Fiscal Policy Institute, Government of Karnataka</li>
-            <li>Advisor &amp; Resource Person, Karnataka State Council for Science and Technology (KSCST), Government of Karnataka</li>
-            <li>Advisor/Resource Person, Visvesvaraya Trade Promotion Centre (VTPC), Government of Karnataka</li>
-            <li>Founder Member, Foundation for Data Protection and Privacy (FDPPI)</li>
-            <li>Member, Advisory Board, Indian Legal Solution Journal (ILSJCCL)</li>
-            <li>Guest Faculty at 30+ colleges and institutions</li>
+            <li>Advisor and Resource Person, Karnataka State Council for Science &amp; Technology (KSCST), and Visweswaraya Trade Promotion Centre (VTPC), Government of Karnataka</li>
+            <li>Founder Member, Foundation of Data Protection Professionals in India (FDPPI)</li>
             <li>Special Director, Association of Independent Data Auditors of India (AIDAI)</li>
           </ul>
         </div>
+        <div>
+          <h3>Public service</h3>
+          <p>Central Board of Indirect Taxes and Customs, Government of India</p>
+          <dl class="dates">
+            <div><dt>30 December 1981</dt><dd>Joined service</dd></div>
+            <div><dt>31 May 2018</dt><dd>Retired on superannuation as Assistant Director</dd></div>
+          </dl>
+          <h3>Education</h3>
+          <p><strong>B.Sc., LL.B.</strong></p>
+          <p>PG Diplomas in:</p>
+          <ul class="ruled">
+            <li>Intellectual Property Rights Law, National Law School of India University (NLSIU)</li>
+            <li>Cyber Law and Cyber Forensics, National Law School of India University (NLSIU)</li>
+            <li>Business Administration (St. Joseph&rsquo;s)</li>
+            <li>National Social Service (NSS)</li>
+          </ul>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Achievements Section -->
-  <section id="achievements" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Achievements</h2>
-        <div class="section-line"></div>
-        <p class="section-subtitle">A timeline of milestones and accomplishments</p>
+    <!-- Awards -->
+    <section id="achievements" class="band tint">
+      <div class="wrap">
+        <h2>Awards and recognition</h2>
+        <div class="awards">
+          <article>
+            <button type="button" class="photo" data-cap="Receiving the Outstanding Faculty of NACIN award from Shri Arun Jaitley, Finance Minister, 1 October 2017">
+              <img src="images/fm-award.jpg" width="1600" height="1059" alt="M. G. Kodandaram receiving an award from Finance Minister Shri Arun Jaitley" loading="lazy" decoding="async">
+            </button>
+            <p class="when">1 October 2017</p>
+            <h3>Outstanding Faculty of NACIN</h3>
+            <p>Felicitated by Shri Arun Jaitley, Finance Minister, Government of India, at the NACIN Founding Day celebration, for his contribution to training and capacity building.</p>
+          </article>
+          <article>
+            <button type="button" class="photo" data-cap="Receiving the Privacy Advocate of the Year 2023 award at IDPS 2023, 25 November 2023">
+              <img src="images/privacy-award-sm.jpg" width="1500" height="1000" alt="M. G. Kodandaram receiving the Privacy Advocate of the Year 2023 award on stage" loading="lazy" decoding="async">
+            </button>
+            <p class="when">25 November 2023</p>
+            <h3>Privacy Advocate of the Year 2023</h3>
+            <p>Received from Hon. Dr. Justice H. B. Prabhakara Shastri at IDPS 2023, the International Privacy Summit conducted by FDPPI and Manipal Law School.</p>
+          </article>
+        </div>
+        <p class="sanman">Recipient of the <strong>Sanman Award</strong> from CBIC.</p>
       </div>
-      <div class="timeline">
-        <div class="timeline-item left anim">
-          <div class="timeline-content">
-            <div class="timeline-year">1981&ndash;2018</div>
-            <h3>Joined Indian Revenue Service</h3>
-            <p>Began a distinguished career with CBIC on 30 December 1981, and retired, on superannuation, from Government service on 31 May 2018, as the Assistant Director of the National Academy of Customs, Indirect Taxes &amp; Narcotics (NACIN) in Bengaluru.</p>
-          </div>
-        </div>
-        <div class="timeline-item right anim">
-          <div class="timeline-content">
-            <div class="timeline-year">25+ Years</div>
-            <h3>NACIN In-House Faculty</h3>
-            <p>Served as regular in-house faculty at NACIN for over 25 years, training thousands of IRS officers and government officials across the country.</p>
-          </div>
-        </div>
-        <div class="timeline-item left anim">
-          <div class="timeline-content highlight">
-            <div class="timeline-year">Oct 2017</div>
-            <h3>Felicitated by Finance Minister</h3>
-            <img src="images/fm-award.jpg" alt="M. G. Kodandaram receiving the Outstanding Faculty award from Finance Minister Shri Arun Jaitley" class="timeline-img" loading="lazy" decoding="async">
-            <p>On 1 October 2017, during the Founding Day celebrations of the National Academy of Customs, Indirect Taxes &amp; Narcotics (NACIN), Shri Arun Jaitley, the then Union Finance Minister of India, felicitated M. G. Kodandaram as the <strong>Outstanding Faculty of NACIN</strong> in recognition of his exceptional contribution to training, professional development and capacity building. The honour acknowledged his sustained commitment to strengthening officers&rsquo; knowledge and skills through effective training and academic excellence.</p>
-          </div>
-        </div>
-        <div class="timeline-item right anim">
-          <div class="timeline-content">
-            <div class="timeline-year">2017</div>
-            <h3>GST Master Trainer</h3>
-            <p>Continued to serve as Master Trainer of GST for CBIC, playing a pivotal role in India&rsquo;s historic transition to the GST regime.</p>
-          </div>
-        </div>
-        <div class="timeline-item left anim">
-          <div class="timeline-content">
-            <div class="timeline-year">2018</div>
-            <h3>Sanman Award from CBIC</h3>
-            <p>Received the prestigious <strong>Sanman Award</strong> from the Central Board of Indirect Taxes &amp; Customs in recognition of distinguished service.</p>
-          </div>
-        </div>
-        <div class="timeline-item right anim">
-          <div class="timeline-content">
-            <div class="timeline-year">May 2018</div>
-            <h3>Retirement &amp; New Beginnings</h3>
-            <p>Retired on superannuation on 31 May 2018 after nearly 37 years. Immediately began practice as an Advocate &amp; Consultant.</p>
-          </div>
-        </div>
-        <div class="timeline-item left anim">
-          <div class="timeline-content highlight">
-            <div class="timeline-year">Sep 2022</div>
-            <h3>Book Released by CBIC Chairman</h3>
-            <img src="images/gst-ready-reckoner.jpg" alt="GST Law Ready Reckoner book cover" class="timeline-img" loading="lazy" decoding="async">
-            <p>Shri Vivek Johri, Chairman of CBIC, released <em>GST Law &ndash; Ready Reckoner</em> authored by M. G. Kodandaram at Central Revenue Building, Bangalore on 12.09.2022.</p>
-          </div>
-        </div>
-        <div class="timeline-item right anim">
-          <div class="timeline-content highlight">
-            <div class="timeline-year">Nov 2023</div>
-            <h3>Privacy Advocate of the Year</h3>
-            <img src="images/privacy-award-sm.jpg" alt="M. G. Kodandaram receiving the Privacy Advocate of the Year 2023 award" class="timeline-img" loading="lazy" decoding="async">
-            <p>Received the <strong>&lsquo;Privacy Advocate of the Year 2023&rsquo;</strong> award at the IDPS 2023 International Privacy Summit conducted by FDPPI and Manipal Law School, from Hon. Dr. Justice H. B. Prabhakara Shastri on 25 November 2023.</p>
-          </div>
-        </div>
-        <div class="timeline-item left anim">
-          <div class="timeline-content highlight">
-            <div class="timeline-year">Oct 2025</div>
-            <h3>Two New Books Released</h3>
-            <img src="images/book-citizen-centric.png" alt="Moving Towards Citizen Centric GST Laws in India book cover" class="timeline-img" loading="lazy" decoding="async">
-            <p>Shri B.V. Kumar, IRS (Retd.), Former Member of CBIC, released two new books: <em>&ldquo;Moving Towards Citizen Centric &ndash; GST Laws in India&rdquo;</em> and <em>&ldquo;New NextGen GST 2.0 Reforms with Rates &amp; Exemptions&rdquo;</em> at Cauvery Hall, Central Revenue Building, Bangalore on 11.10.2025.</p>
-          </div>
-        </div>
-        <div class="timeline-item right anim">
-          <div class="timeline-content">
-            <div class="timeline-year">Ongoing</div>
-            <h3>Guest Faculty &amp; Mentor</h3>
-            <img src="images/mgk-workshop.jpg" alt="M. G. Kodandaram at a training workshop" class="timeline-img" loading="lazy" decoding="async">
-            <p>Serves as guest faculty across <a href="institutes.html" class="text-link">27+ colleges and 36+ training institutes</a>, educating the next generation of tax and legal professionals.</p>
-            <p><a href="institutes.html" class="text-link strong">View the full list &rarr;</a></p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Expertise Section -->
-  <section id="expertise" class="section alt-bg">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Areas of Expertise</h2>
-        <div class="section-line"></div>
-        <p class="section-subtitle">Decades of mastery across taxation, law, and policy</p>
-      </div>
-      <div class="expertise-grid">
-        <div class="expertise-card anim"><h3>GST</h3><p>Goods &amp; Services Tax law, compliance, returns, classification, and practitioner certification</p></div>
-        <div class="expertise-card anim"><h3>Customs</h3><p>Customs law, tariff classification, valuation, anti-smuggling, and trade facilitation</p></div>
-        <div class="expertise-card anim"><h3>Central Excise</h3><p>Excise duty, manufacturing processes, CENVAT credit, and compliance</p></div>
-        <div class="expertise-card anim"><h3>Foreign Trade Policy</h3><p>FTP, export procedures, SEZ, SCOMET controls, and trade agreements including WTO</p></div>
-        <div class="expertise-card anim"><h3>IPR Law</h3><p>Patents, trademarks, copyrights, industrial designs, GIs, and commercialization</p></div>
-        <div class="expertise-card anim"><h3>Cyber Law &amp; Forensics</h3><p>IT Act, digital evidence, e-signatures, cybercrimes, and cyber security compliance</p></div>
-        <div class="expertise-card anim"><h3>Data Protection</h3><p>DPDP Act 2023, privacy compliance, data valuation &mdash; FDPPI Founder Member</p></div>
-        <div class="expertise-card anim"><h3>FEMA &amp; PMLA</h3><p>Foreign Exchange Management and Prevention of Money Laundering compliance</p></div>
-        <div class="expertise-card anim"><h3>New Criminal Laws</h3><p>BNS, BNSS, BSA &mdash; Bharatiya Nyaya Sanhita, Nagarik Suraksha Sanhita, Sakshya Adhiniyam</p></div>
-        <div class="expertise-card anim"><h3>Right to Information</h3><p>RTI Act &mdash; government transparency, accountability, and citizen empowerment</p></div>
-        <div class="expertise-card anim"><h3>Environmental Laws</h3><p>Environmental protection, MEAs, green customs, and pollution control</p></div>
-        <div class="expertise-card anim"><h3>Service Tax</h3><p>Service tax provisions, classification, assessment, and adjudication procedures</p></div>
-      </div>
-    </div>
-  </section>
+    <!-- Books -->
+    <section id="publications" class="band">
+      <div class="wrap">
+        <h2>Books</h2>
+        <p class="sub">All published by Karnataka Law Journal Publications (KLJ), Puliani &amp; Puliani.</p>
+        <div class="shelf">
+          <ol class="stack">
+            <li>The GST Appellate Tribunal (GSTAT) Companion: Law, Procedure, Practice and Thought Leadership</li>
+            <li>New NextGen GST 2.0 Reforms with Rates &amp; Exemptions</li>
+            <li>Moving Towards Citizen Centric &ndash; GST Laws in India</li>
+            <li>GST Law &ndash; Ready Reckoner</li>
+            <li>A Practical Guide to GST Practitioners&rsquo; Examination</li>
+            <li>GST Classification</li>
+            <li>GST at a Glance &ndash; Concept, Law &amp; Procedure</li>
+          </ol>
+          <img class="cover" src="images/book-citizen-centric.png" width="586" height="894" alt="Cover of Moving Towards Citizen Centric GST Law in India" loading="lazy" decoding="async">
+        </div>
 
-  <!-- Books Section -->
-  <section id="publications" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Books</h2>
-        <div class="section-line"></div>
-        <p class="section-subtitle">Published works for legal &amp; tax professionals &mdash; all by Karnataka Law Journal Publications (KLJ), Puliani &amp; Puliani</p>
-      </div>
-      <div class="books-grid">
-        <div class="book-card anim">
-          <div class="book-cover">
-            <div class="book-spine"></div>
-            <div class="book-face">
-              <span class="book-face-title">GST at a Glance &ndash; Concept, Law &amp; Procedure</span>
-              <span class="book-face-author">M. G. Kodandaram</span>
-            </div>
+        <h3 class="releases-title">Book releases</h3>
+        <div class="release">
+          <div class="shots">
+            <button type="button" class="photo" data-cap="Release of The GST Appellate Tribunal (GSTAT) Companion, Alliance University, Bengaluru, 4 September 2026">
+              <img src="images/release-2026-gstat.jpg" width="548" height="365" alt="Guests on stage holding copies of the GSTAT Companion" loading="lazy" decoding="async">
+            </button>
           </div>
-          <div class="book-info">
-            <h3>GST at a Glance &ndash; Concept, Law &amp; Procedure</h3>
-            <p>A concise overview of GST covering fundamental concepts, legal framework, and procedural aspects.</p>
-            <span class="book-meta">KLJ Publications &bull; Puliani &amp; Puliani</span>
+          <div>
+            <p class="when">4 September 2026</p>
+            <h4>The GST Appellate Tribunal (GSTAT) Companion</h4>
+            <p>Released by the Chief Guest, Hon&rsquo;ble Shri Prabhakaran P.&nbsp;M., Judicial Member, GSTAT, Bengaluru Bench, at Alliance University, Bengaluru.</p>
           </div>
         </div>
-        <div class="book-card anim">
-          <div class="book-cover alt1">
-            <div class="book-spine"></div>
-            <div class="book-face">
-              <span class="book-face-title">GST Classification</span>
-              <span class="book-face-author">M. G. Kodandaram</span>
-            </div>
+        <div class="release">
+          <div class="shots two">
+            <button type="button" class="photo" data-cap="Release of two books at Cauvery Hall, CR Building, Bengaluru, 11 October 2025">
+              <img src="images/release-2025-books.jpg" width="694" height="463" alt="Guests on a flower-lined stage holding copies of a new book" loading="lazy" decoding="async">
+            </button>
+            <button type="button" class="photo" data-cap="Release of two books at Cauvery Hall, CR Building, Bengaluru, 11 October 2025">
+              <img src="images/release-2025-books-2.jpg" width="652" height="435" alt="Guests on the same stage holding copies of the second book" loading="lazy" decoding="async">
+            </button>
           </div>
-          <div class="book-info">
-            <h3>GST Classification</h3>
-            <p>Detailed guide on classification of goods and services under GST &mdash; rules of interpretation, HSN codes, and SAC codes.</p>
-            <span class="book-meta">KLJ Publications &bull; Puliani &amp; Puliani</span>
-          </div>
-        </div>
-        <div class="book-card anim">
-          <div class="book-cover alt2">
-            <div class="book-spine"></div>
-            <div class="book-face">
-              <span class="book-face-title">A Practical Guide to GST Practitioners&rsquo; Examination</span>
-              <span class="book-face-author">M. G. Kodandaram</span>
-            </div>
-          </div>
-          <div class="book-info">
-            <h3>A Practical Guide to GST Practitioners&rsquo; Examination</h3>
-            <p>Comprehensive guide through GST law, procedures, and practitioner certification examination.</p>
-            <span class="book-meta">KLJ Publications &bull; Puliani &amp; Puliani</span>
+          <div>
+            <p class="when">11 October 2025</p>
+            <h4>Moving Towards Citizen Centric &ndash; GST Laws in India, and New NextGen GST 2.0 Reforms with Rates &amp; Exemptions</h4>
+            <p>Both released by Shri B.&nbsp;V. Kumar, IRS (Retd.), Former Member of CBIC, at Cauvery Hall, CR Building, Bengaluru.</p>
+            <p class="also">Also present: Dr. Abdulla Saleem, IPS, Director General &amp; Inspector General of Police; Shri Najib Shah, IRS (Retd.), Former Chairman, CBIC; Shri Ashish Chandan, IRS, Chief Commissioner of Customs, Bengaluru; Shri Costao Fernandes, Celebrity Customs Officer (Special Guest); and Shri Narayanaswamy G., IRS (Retd.), President, SAMPRABHA.</p>
           </div>
         </div>
-        <div class="book-card anim">
-          <div class="book-cover-img">
-            <img src="images/gst-ready-reckoner.jpg" alt="GST Law Ready Reckoner book cover">
+        <div class="release">
+          <div class="shots">
+            <button type="button" class="photo" data-cap="Release of GST Law &ndash; Ready Reckoner, CR Building, Bengaluru, 12 September 2022">
+              <img src="images/release-2022-ready-reckoner.jpg" width="497" height="310" alt="Guests on stage at the release of GST Law Ready Reckoner" loading="lazy" decoding="async">
+            </button>
           </div>
-          <div class="book-info">
-            <h3>GST Law &ndash; Ready Reckoner</h3>
-            <p>A-to-Z quick reference covering all aspects of GST law and procedures. Released by Shri Vivek Johri, Chairman CBIC, in September 2022.</p>
-            <span class="book-meta">KLJ Publications &bull; Puliani &amp; Puliani</span>
-          </div>
-        </div>
-        <div class="book-card anim">
-          <div class="book-cover-img">
-            <img src="images/book-citizen-centric.png" alt="Moving Towards Citizen Centric GST Laws in India book cover">
-          </div>
-          <div class="book-info">
-            <h3>Moving Towards Citizen Centric &ndash; GST Laws in India</h3>
-            <p>Explores the evolution of GST towards a more citizen-friendly framework. Released by Shri B.V. Kumar, IRS (Retd.) in October 2025.</p>
-            <span class="book-meta">KLJ Publications &bull; Puliani &amp; Puliani &bull; 2025</span>
-          </div>
-        </div>
-        <div class="book-card anim">
-          <div class="book-cover alt1">
-            <div class="book-spine"></div>
-            <div class="book-face">
-              <span class="book-face-title">New NextGen GST 2.0 Reforms with Rates &amp; Exemptions</span>
-              <span class="book-face-author">M. G. Kodandaram</span>
-            </div>
-          </div>
-          <div class="book-info">
-            <h3>New NextGen GST 2.0 Reforms with Rates &amp; Exemptions</h3>
-            <p>Covers the next generation of GST reforms, updated rates, and exemption structures. Released at Central Revenue Building, Bangalore in October 2025.</p>
-            <span class="book-meta">KLJ Publications &bull; Puliani &amp; Puliani &bull; 2025</span>
+          <div>
+            <p class="when">12 September 2022</p>
+            <h4>GST Law &ndash; Ready Reckoner</h4>
+            <p>Released by Shri Vivek Johri, Chairman, CBIC, at CR Building, Bengaluru.</p>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Articles Section -->
-  <section id="articles" class="section alt-bg">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Articles &amp; Publications</h2>
-        <div class="section-line"></div>
-        <p class="section-subtitle">Over 405 articles published across GST, IPR, Cyber &amp; Privacy Law, Customs, Environment, and more</p>
+    <!-- Training -->
+    <section id="training" class="band tint">
+      <div class="wrap">
+        <div class="split-head" id="expertise">
+          <div>
+            <h2>Training</h2>
+            <p class="sub">116 topics recently handled, across five areas.</p>
+          </div>
+          <div>
+            <h3>Subjects taught</h3>
+            <p>GST, Customs, Excise, Foreign Trade Policy (FTP), IPR law, Right to Information (RTI), Foreign Exchange Management Act (FEMA), Special Economic Zones (SEZ), Bharatiya Nyaya Sanhita (BNS), Bharatiya Nagarik Suraksha Sanhita (BNSS), Bharatiya Sakshya Adhiniyam (BSA), cyber law, cyber forensics, the Indian privacy regime and environmental laws.</p>
+          </div>
+        </div>
+        <details class="fold" open>
+          <summary><span class="fold-name">GST: law and procedure</span><span class="fold-count">27 topics</span></summary>
+          <ul class="columns">
+            <li>GST: an overview</li>
+            <li>GST registration: law and procedure</li>
+            <li>GST and the Indian economy</li>
+            <li>Moving towards citizen-centric GST</li>
+            <li>Implications of GST in imports and exports</li>
+            <li>Input tax credit (ITC) under GST</li>
+            <li>Input Service Distributor</li>
+            <li>Levy and supply under GST</li>
+            <li>GST composition scheme</li>
+            <li>Valuation of goods and services</li>
+            <li>Classification of goods and services: rules of interpretation</li>
+            <li>Time and place of supply</li>
+            <li>GST returns and records</li>
+            <li>GST refunds</li>
+            <li>E-way bill and e-invoice</li>
+            <li>Anti-profiteering under GST</li>
+            <li>GST network and utilities</li>
+            <li>GST Suvidha Providers</li>
+            <li>GST Practitioners</li>
+            <li>GST on sports and games</li>
+            <li>Works contract in the GST regime</li>
+            <li>Actionable claims under GST</li>
+            <li>Electronic games</li>
+            <li>GST on the entertainment industry</li>
+            <li>GST on IP-related activities</li>
+            <li>Job work in GST</li>
+            <li>Transitional provisions: TRAN-1 and TRAN-2</li>
+          </ul>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-name">GST: audit, adjudication and litigation</span><span class="fold-count">17 topics</span></summary>
+          <ul class="columns">
+            <li>Understanding GST through case laws</li>
+            <li>Analysis of recent court decisions</li>
+            <li>Search, seizure and prosecution</li>
+            <li>Effective audit under GST</li>
+            <li>Adjudication in GST</li>
+            <li>Interpretation of taxation laws</li>
+            <li>Drafting an adjudication order: avoidable omissions and commissions</li>
+            <li>Penalty provisions under GST</li>
+            <li>Procedures for the issuance of show cause notices (SCN)</li>
+            <li>Drafting of SCNs and common mistakes</li>
+            <li>Scope of corrigendum after issuance of an SCN</li>
+            <li>Implications of IBC on GST litigation</li>
+            <li>Principles of natural justice</li>
+            <li>Demands and recovery: SCN and adjudication proceedings</li>
+            <li>Role of the adjudicating authority and the decision-making process</li>
+            <li>Personal hearing: how to conduct</li>
+            <li>Importance of precedents and circulars during adjudication; interpretation of tax legislation</li>
+          </ul>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-name">Customs and foreign trade</span><span class="fold-count">36 topics</span></summary>
+          <ul class="columns">
+            <li>Overview of the Customs Act</li>
+            <li>Customs duty: history, evolution and present status</li>
+            <li>Customs formations under CBIC</li>
+            <li>Overview of Customs functions; Citizen Charter</li>
+            <li>Recent reforms in Customs</li>
+            <li>Role of Customs in national economic security</li>
+            <li>WCO and Customs international cooperation</li>
+            <li>WTO Trade Facilitation Agreement</li>
+            <li>Time Release Study (TRS) in Customs, WCO and TFAs</li>
+            <li>Foreign Trade Policy 2023</li>
+            <li>Faceless assessment</li>
+            <li>Ease of doing business: Faceless Customs</li>
+            <li>Turant Suvidha Kendra and Turant Customs</li>
+            <li>New initiatives such as e-Sanchit, SWIFT, AEO, DPD and DFE</li>
+            <li>In-bond manufacturing scheme</li>
+            <li>Customs procedures for export</li>
+            <li>Export by post and courier</li>
+            <li>CITES: export control</li>
+            <li>SCOMET: export control</li>
+            <li>Sea Cargo Manifest and Transhipment Regulations, 2018</li>
+            <li>Transit and transhipment regulations</li>
+            <li>Classification of goods and rules of interpretation</li>
+            <li>CAROTAR 2020</li>
+            <li>BIS, EPR and LMA in Customs</li>
+            <li>IGCR procedure, Customs audit and claim of refund</li>
+            <li>Customs bonds</li>
+            <li>Drawback under Customs</li>
+            <li>Baggage clearance procedure</li>
+            <li>Unaccompanied baggage, rates of duties and free allowances</li>
+            <li>IPR protection in Customs</li>
+            <li>Intellectual Property Rights (Imported Goods) Enforcement Rules, 2007</li>
+            <li>Allied Acts of Customs</li>
+            <li>Key takeaways from the Canon decision of the Apex Court</li>
+            <li>Green Customs: international environmental conventions</li>
+            <li>MEAs and environmental laws of India</li>
+            <li>Human trafficking: role of Customs officers in prevention</li>
+          </ul>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-name">Intellectual property rights</span><span class="fold-count">24 topics</span></summary>
+          <ul class="columns">
+            <li>Overview of IPR</li>
+            <li>Overview of patents</li>
+            <li>Filing patent applications in India</li>
+            <li>Overview of trademarks</li>
+            <li>Filing trademark applications in India</li>
+            <li>Trademark database search, with practical session</li>
+            <li>Overview of copyrights</li>
+            <li>Classification of copyright</li>
+            <li>Overview of industrial designs</li>
+            <li>Filing industrial design applications in India</li>
+            <li>Overview of geographical indications (GIs)</li>
+            <li>Filing GI applications in India</li>
+            <li>IPR and the Indian economy</li>
+            <li>IPRs and their role in business</li>
+            <li>Problem solving and ideation</li>
+            <li>Role of business management professionals in commercialising IPRs</li>
+            <li>National IPR policy: implementation and challenges</li>
+            <li>IP tools for engineering</li>
+            <li>Commercialisation of IP</li>
+            <li>Commercialisation and litigation in IP matters</li>
+            <li>IPR protection in the cyber environment</li>
+            <li>Startup, incubator and accelerator schemes</li>
+            <li>IPR implications in Customs</li>
+            <li>Moving towards an innovative India</li>
+          </ul>
+        </details>
+        <details class="fold">
+          <summary><span class="fold-name">Cyber law, data protection and criminal law</span><span class="fold-count">12 topics</span></summary>
+          <ul class="columns">
+            <li>Overview of the Digital Personal Data Protection Act, 2023</li>
+            <li>Personal data protection in GSTN and ICEGATE</li>
+            <li>Information Technology Act, 2000</li>
+            <li>E-commerce contracts</li>
+            <li>Digital signature and e-signature</li>
+            <li>Cybercrimes and remedies</li>
+            <li>Cyber security: compliance mechanism</li>
+            <li>Cyber forensics for investigation</li>
+            <li>Digital evidence: the new norms</li>
+            <li>Evidence in the cyber environment: opportunities and challenges</li>
+            <li>Challenges in privacy protection in present society</li>
+            <li>New criminal laws of India</li>
+          </ul>
+        </details>
+        <div class="invite">
+          <p>Guest faculty for government institutes, trade bodies, universities and colleges across India.</p>
+          <a class="btn" href="institutes.html">See where he has taught</a>
+        </div>
       </div>
+    </section>
 
+    <!-- Articles: to add one, copy an article-item link into its year and update the counts -->
+    <section id="articles" class="band">
+      <div class="wrap">
+        <h2>Articles</h2>
+        <p class="sub">Over 500 articles in journals and magazines. Those published online at Naavi.org and TaxIndiaOnline can be read here.</p>
       <div class="articles-category">
         <h3 class="category-title"><span class="category-label">Data Protection &amp; Cyber Law</span><span class="category-badge">Naavi.org &bull; 20 articles</span></h3>
-        <details class="year-group" open>
-          <summary><span class="year-name">2026</span><span class="year-count">10 articles</span></summary>
+        <details class="fold" open>
+          <summary><span class="fold-name">2026</span><span class="fold-count">10 articles</span></summary>
           <div class="articles-list">
             <a href="https://www.naavi.org/wp/depa-for-ai-global-risks-digital-sovereignty-and-secure-governance/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">DEPA for AI: Global Risks, Digital Sovereignty and Secure Governance</span><span class="article-meta">28 December 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/indias-data-empowerment-and-protection-architecture-depa-building-a-trusted-data-ecosystem-for-the-age-of-ai/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">India&#8217;s Data Empowerment and Protection Architecture (DEPA): Building a Trusted Data Ecosystem for the Age of AI</span><span class="article-meta">1 December 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/from-compliance-to-accountability-dgpsi-and-independent-data-auditing-under-dpdp-regime-by-mr-m-g-kodandaram/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">From Compliance to Accountability: DGPSI and Independent Data Auditing under DPDP Regime</span><span class="article-meta">23 September 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/from-privacy-compliance-to-data-trust-naavis-personal-data-governance-framework-for-organisations-mr-m-g-kodandaram-irs/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">From Privacy Compliance to Data Trust: NAAVI&#8217;s Personal Data Governance Framework for Organisations</span><span class="article-meta">9 September 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/protecting-personal-data-in-educational-institutions-legal-and-practical-challenges-under-the-dpdp-act-2023-m-g-kodandaram/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Protecting Personal Data in Educational Institutions: Legal and Practical Challenges under the DPDP Act, 2023</span><span class="article-meta">27 August 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/banking-in-the-era-of-the-digital-personal-data-protection-act-2023-compliance-framework-and-emerging-challengesguest-post-by-mr-m-g-kodandaram/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Banking in the Era of the Digital Personal Data Protection Act, 2023: Compliance Framework and Emerging Challenges</span><span class="article-meta">1 August 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/privacy-in-the-age-of-permanent-memory-analysing-the-delhi-high-courts-right-to-be-forgotten-judgment/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Privacy in the Age of Permanent Memory: Analysing the Delhi High Court&#8217;s Right to Be Forgotten Judgment</span><span class="article-meta">12 July 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/implications-of-the-dpdp-act-2023-and-rules-2025-on-the-draft-regulations-for-use-of-artificial-intelligence-in-courts-2026-mr-m-g-kodandaram/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Implications of the DPDP Act, 2023 and Rules, 2025 on the Draft &#8220;Regulations for Use of Artificial Intelligence in Courts, 2026&#8221;</span><span class="article-meta">14 June 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/code-of-ethics-for-data-privacy-auditors-under-the-dpdp-regime/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Code of Ethics for Data Privacy Auditors under the DPDP Regime</span><span class="article-meta">4 June 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/tax-professionals-in-the-age-of-personal-data-protection-operational-and-legal-impacts-of-dpdp-act/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Tax Professionals in the Age of Personal Data Protection: Operational and Legal Impacts of DPDP Act</span><span class="article-meta">5 January 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2025</span><span class="year-count">7 articles + 1 report</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2025</span><span class="fold-count">7 articles + 1 report</span></summary>
           <div class="articles-list">
             <a href="https://www.naavi.org/wp/governing-ai-generated-content-intermediary-compliance-free-speech-and-regulatory-prudence/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Governing AI-Generated Content: Intermediary Compliance, Free Speech, and Regulatory Prudence</span><span class="article-meta">25 December 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/rbi-directions-on-implementation-of-ai-in-financial-services-m-g-kodandaram/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">RBI Directions on Implementation of AI in Financial Services</span><span class="article-meta">11 September 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/facing-the-future-pdp-compliance-and-ai-as-twin-challenges-by-m-g-kodandaram/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Facing the Future: PDP Compliance and AI as Twin Challenges</span><span class="article-meta">31 August 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/legal-and-digital-synergy-in-indian-healthcare-the-nabh-dpdp-compliance-standard/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Legal and Digital Synergy in Indian Healthcare: The NABH-DPDP Compliance Standard</span><span class="article-meta">14 July 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/modernising-evidence-law-the-bharatiya-sakshya-adhiniyam-2023-bsa-in-the-digital-age/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Modernising Evidence Law: The Bharatiya Sakshya Adhiniyam, 2023 (BSA) in the Digital Age</span><span class="article-meta">2 June 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/bis-draft-guidelines-for-e-commerce-safeguarding-personal-data/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">BIS Draft Guidelines for E-Commerce: Safeguarding Personal Data</span><span class="article-meta">23 April 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/star-health-insurance-data-breach-analysis-by-advocate-m-g-kodandaram/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Star Health Insurance Data Breach &mdash; Legal Analysis</span><span class="article-meta">19 February 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://naavi.org/uploads_wp/2025/star_breach_report_kodandram.pdf" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Remedies on Privacy Breach &mdash; A Case Study of Star Health Insurance</span><span class="article-meta">Full report &bull; PDF</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2020</span><span class="year-count">3 articles</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2020</span><span class="fold-count">3 articles</span></summary>
           <div class="articles-list">
             <a href="https://www.naavi.org/wp/data-trust-score-thoughts-on-legal-framework-part-3/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Data Trust Score &#8211; thoughts on legal framework (Part 3)</span><span class="article-meta">6 December 2020</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/data-trust-score-thoughts-on-legal-framework-part-2/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Data Trust Score &#8211; thoughts on legal framework (Part 2)</span><span class="article-meta">5 December 2020</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://www.naavi.org/wp/data-trust-score-thoughts-on-legal-framework-part-1/" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Data Trust Score &#8211; thoughts on legal framework (Part 1)</span><span class="article-meta">4 December 2020</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
@@ -616,503 +463,325 @@
 
       <div class="articles-category">
         <h3 class="category-title"><span class="category-label">Guest Columns on Tax, Privacy &amp; Law</span><span class="category-badge">TaxIndiaOnline &bull; 89 articles</span></h3>
-        <details class="year-group" open>
-          <summary><span class="year-name">2026</span><span class="year-count">22 articles</span></summary>
+        <details class="fold" open>
+          <summary><span class="fold-name">2026</span><span class="fold-count">22 articles</span></summary>
           <div class="articles-list">
             <a href="https://taxindiaonline.com/news/guest_column/details?id=57683" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">AI-Assisted Administration, Not AI-Determined Adjudication</span><span class="article-meta">28 December 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=57605" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">AI as a Data Processor: Redefining Fiduciary Responsibility under DPDP Act</span><span class="article-meta">18 December 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=57496" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">From Privacy Rights to Institutional Accountability: Implementing India's Digital Personal Data Protection Framework</span><span class="article-meta">7 December 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=57356" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Artificial Intelligence in Decision-Making: Lessons from Indian Courts</span><span class="article-meta">23 November 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=57220" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Performance of Special Valuation Branch (SVB)</span><span class="article-meta">9 November 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=57061" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">IPRs in Customs Valuation: Statutory Principles and Judicial Perspectives</span><span class="article-meta">23 October 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=57000" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Reopening of Classification Disputes: Powers under GST and Customs</span><span class="article-meta">15 October 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=55904" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Classification lessons from Welkin Foods</span><span class="article-meta">5 October 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=55819" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Innovation to Taxation: GST As a Tax on the Economic Journey</span><span class="article-meta">25 September 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=55582" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Implementing the DPDP Act: Challenges for Educational Institutions</span><span class="article-meta">2 September 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=55438" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Dharma, Mitakshara and Vijnaneshwara: The Enduring Architecture of Indian Jurisprudence</span><span class="article-meta">19 August 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=55289" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Digital Personal Data Protection in Banking: Legal and Regulatory Challenges</span><span class="article-meta">3 August 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=55184" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Remembering to Forget!</span><span class="article-meta">22 July 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=55069" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Lessons from Sirpur and Triveni &mdash; Determining Movable Goods and Immovable Property</span><span class="article-meta">10 July 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=54828" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Judicial AI in the Age of Data Protection: Examining India's Emerging Regulatory Architecture</span><span class="article-meta">17 June 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=54697" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">India's DPDP Regime: Implementation Challenges</span><span class="article-meta">4 June 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=54546" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Writ Jurisdiction: Limits, Exceptions, and Emerging Trends</span><span class="article-meta">20 May 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=54305" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Evolution of Federal Foundations of Indian GST</span><span class="article-meta">27 April 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=54105" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Establishing India's First Digitally-Driven Tribunal</span><span class="article-meta">6 April 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=53749" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Privacy and Property: Reconciling the DPDP Act with IP Law</span><span class="article-meta">27 February 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=53359" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">'Digital Trust' on Trial</span><span class="article-meta">22 January 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=53195" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Reframing Tax Practice in the era of DPDP Act, 2023</span><span class="article-meta">5 January 2026</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2025</span><span class="year-count">20 articles</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2025</span><span class="fold-count">20 articles</span></summary>
           <div class="articles-list">
             <a href="https://taxindiaonline.com/news/guest_column/details?id=53080" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Time-sensitive adjudication is the need of the hour</span><span class="article-meta">22 December 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=52827" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Digital justice &mdash; Overlapping statutes is a structural necessity</span><span class="article-meta">24 November 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=52549" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Bridging the GST Divide: Towards a Unified Backend Framework</span><span class="article-meta">24 October 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=52467" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Enhancing Efficiency in Digital GST Tribunals</span><span class="article-meta">14 October 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=52152" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Electronic Evidence in Customs Jurisprudence</span><span class="article-meta">8 September 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=52084" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Time to implement DPDPA, 2023 is NOW</span><span class="article-meta">1 September 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=51872" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Technology fails tax reform &mdash; Digital Lag compromises GST efficiency</span><span class="article-meta">6 August 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=51668" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Director's Criminal Liability under the Income Tax Act</span><span class="article-meta">14 July 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=51606" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Collision of Statutes: Prosecutorial Dilemmas in Cybercrime Cases</span><span class="article-meta">7 July 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=51526" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Titular character: SC on Corporate Criminality &mdash; Implications in Taxation laws</span><span class="article-meta">27 June 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=51399" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Breathing Unequally: Environmental Injustice in India</span><span class="article-meta">12 June 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=51298" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Digital Evidence &mdash; The judicial approach</span><span class="article-meta">30 May 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=51203" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Coconut Oil, Classification, and the Law</span><span class="article-meta">19 May 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=51155" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Digital Evidence in Income Tax Proceedings</span><span class="article-meta">13 May 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=51090" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Patent Law at the Crossroads</span><span class="article-meta">5 May 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=50893" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Roots Uprooted: The Ecological Cost</span><span class="article-meta">10 April 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=50761" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">E-Commerce in Digital Age: Integrating BIS Guidelines with DPDP Act</span><span class="article-meta">25 March 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=50599" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Consent Managers &mdash; A Game Changer in Personal Data Protection</span><span class="article-meta">3 March 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=50519" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Reforming GST Classification: Towards a Clearer, Fairer System</span><span class="article-meta">19 February 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=50484" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Drawing the Line &mdash; Home Security vs. Privacy</span><span class="article-meta">14 February 2025</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2024</span><span class="year-count">19 articles</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2024</span><span class="fold-count">19 articles</span></summary>
           <div class="articles-list">
             <a href="https://taxindiaonline.com/news/guest_column/details?id=49901" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Legal Framework for Virtual GST Hearings</span><span class="article-meta">26 November 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=49822" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Puttaswamy's Quest for Privacy: The Path Forward for India</span><span class="article-meta">15 November 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=49741" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">From Compliance to Courtroom: Non-Uniform GST Adjudication Spurs Litigation</span><span class="article-meta">4 November 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=49667" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Urgent Need for Tougher Data Privacy Regulations</span><span class="article-meta">21 October 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=49610" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Lapses in De-Mapping of GST Officers: A Gateway to Fraudulent Activities</span><span class="article-meta">14 October 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=49562" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Privacy in Peril: Have We Forgotten Our Rights?</span><span class="article-meta">7 October 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=49433" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">The Delay Dynamics</span><span class="article-meta">17 September 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=49379" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Greenwashing: A wolf in a sheep's clothing!</span><span class="article-meta">10 September 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=49337" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Faceless GST Adjudication: Simplifying the Path to Fairness</span><span class="article-meta">4 September 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=49243" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Revamping GST Audits: From Inefficiency to Effectiveness</span><span class="article-meta">21 August 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=48978" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Authorisation letter format &amp; E-hearings &mdash; GST Council should take a call</span><span class="article-meta">15 July 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=48714" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">IP for Advancing Sustainable Development Goals</span><span class="article-meta">3 June 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=48580" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Optimise GST Administration Through Call Book System</span><span class="article-meta">13 May 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=47551" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">The Heat is on: Preserving Earth's Climate in the Face of Global Warming</span><span class="article-meta">6 May 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=47451" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">GST Audit: Evolve a Combined and Transparent Procedure</span><span class="article-meta">15 April 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=47425" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Beyond Laws &mdash; Ethical solutions &mdash; Building a flourishing planet</span><span class="article-meta">9 April 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=47367" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Inside GST Audits: Understanding the Hurdles for Registered Taxpayer</span><span class="article-meta">27 March 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=47323" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Privacy at Stake: Evaluating Data Principal Rights in the DPDP Act 2023</span><span class="article-meta">19 March 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=47037" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Tax Practitioners and DPDA Act, 2023</span><span class="article-meta">7 February 2024</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2023</span><span class="year-count">6 articles</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2023</span><span class="fold-count">6 articles</span></summary>
           <div class="articles-list">
             <a href="https://taxindiaonline.com/news/guest_column/details?id=46598" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">DPDP Act 2023 Falls Short on Addressing 'Harm'</span><span class="article-meta">28 November 2023</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=46549" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Electronic Waste Management: Challenges and Opportunities</span><span class="article-meta">20 November 2023</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=46424" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Waning 'Public Interest' &mdash; RTI Act, 2005 amended by DPDP Act, 2023</span><span class="article-meta">31 October 2023</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=46393" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">India's Privacy Journey &mdash; Two Steps Forward, Three Steps Back</span><span class="article-meta">25 October 2023</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=46044" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Inadequacies in the Digital Personal Data Protection Act, 2023</span><span class="article-meta">21 August 2023</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=45673" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Relevance of the Customs Settlement Commission- Eroded?</span><span class="article-meta">19 June 2023</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2022</span><span class="year-count">5 articles</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2022</span><span class="fold-count">5 articles</span></summary>
           <div class="articles-list">
             <a href="https://taxindiaonline.com/news/guest_column/details?id=43922" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">GST Administration &mdash; Need of Comprehensive Approach</span><span class="article-meta">17 August 2022</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=43887" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Use DIN to Reform GST Administration</span><span class="article-meta">10 August 2022</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=43738" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Digital Backend System for Tax Litigation Management</span><span class="article-meta">19 July 2022</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=43094" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Non-uniform Implementation of Unified GST</span><span class="article-meta">23 March 2022</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=42849" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Memorable Moments with Professor Menon</span><span class="article-meta">8 February 2022</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2021</span><span class="year-count">2 articles</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2021</span><span class="fold-count">2 articles</span></summary>
           <div class="articles-list">
             <a href="https://taxindiaonline.com/news/guest_column/details?id=42247" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Are commercial interests interfering with the Citizens' Privacy Rights?</span><span class="article-meta">8 November 2021</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=42102" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Digital GST &mdash; Measures to contain fraud</span><span class="article-meta">11 October 2021</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2020</span><span class="year-count">6 articles</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2020</span><span class="fold-count">6 articles</span></summary>
           <div class="articles-list">
             <a href="https://taxindiaonline.com/news/guest_column/details?id=39967" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Proposed Indian privacy law</span><span class="article-meta">21 December 2020</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=39799" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">SOP for GST Audit &mdash; need of the hour</span><span class="article-meta">24 November 2020</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=38664" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">GST &mdash; Need for 'Bearer Centric Approach'</span><span class="article-meta">21 May 2020</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=38556" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">In pursuit of drinking water in GST regime</span><span class="article-meta">5 May 2020</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=38455" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">COVID-19 &mdash; Ethical approach needed to save Mother Earth</span><span class="article-meta">20 April 2020</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=37881" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Manufacture &mdash; The Ever Haunting Term!</span><span class="article-meta">20 January 2020</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2019</span><span class="year-count">3 articles</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2019</span><span class="fold-count">3 articles</span></summary>
           <div class="articles-list">
             <a href="https://taxindiaonline.com/news/guest_column/details?id=37543" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">DIN tagged communications in Tax regime</span><span class="article-meta">18 November 2019</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=37156" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Classification of services &mdash; a GST nightmare?</span><span class="article-meta">5 September 2019</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=37102" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Need for expansive definition of 'ASSESSMENT' in GST laws</span><span class="article-meta">27 August 2019</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2018</span><span class="year-count">1 article</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2018</span><span class="fold-count">1 article</span></summary>
           <div class="articles-list">
             <a href="https://taxindiaonline.com/news/guest_column/details?id=35505" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Advance the Advance Ruling Mechanism</span><span class="article-meta">24 December 2018</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2016</span><span class="year-count">3 articles</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2016</span><span class="fold-count">3 articles</span></summary>
           <div class="articles-list">
             <a href="https://taxindiaonline.com/news/guest_column/details?id=27724" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Do we need 'Under protest procedure' in GST regime?</span><span class="article-meta">2 August 2016</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=26801" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Forbid the Masked Medicines</span><span class="article-meta">24 April 2016</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=25734" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">Right to Information Act &mdash; Remedies Inbuilt</span><span class="article-meta">11 January 2016</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
-        <details class="year-group">
-          <summary><span class="year-name">2015</span><span class="year-count">2 articles</span></summary>
+        <details class="fold">
+          <summary><span class="fold-name">2015</span><span class="fold-count">2 articles</span></summary>
           <div class="articles-list">
             <a href="https://taxindiaonline.com/news/guest_column/details?id=25274" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">In Quest of 'Person'- Challenge Caused by Cyber Law</span><span class="article-meta">20 November 2015</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
             <a href="https://taxindiaonline.com/news/guest_column/details?id=24979" target="_blank" rel="noopener" class="article-item">
-              <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
               <span class="article-body"><span class="article-title">RTI Act &mdash; Need for Restraint</span><span class="article-meta">19 October 2015</span></span>
-              <span class="article-arrow">&rarr;</span>
             </a>
           </div>
         </details>
@@ -1121,195 +790,115 @@
       <div class="articles-category">
         <h3 class="category-title"><span class="category-label">Presentations &amp; Workshops</span></h3>
         <div class="articles-list">
-          <a href="https://sircoficmai.in/storage/1385/QqfrAC7OVCIUs3hEagkJy5QibSvrsE-metaRlRQIElDTUEgIFNvdXRoQSAxNzA4MjAyNC1jb21wcmVzc2VkLnBkZg==-.pdf" target="_blank" rel="noopener" class="article-item anim">
-            <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
+          <a href="https://sircoficmai.in/storage/1385/QqfrAC7OVCIUs3hEagkJy5QibSvrsE-metaRlRQIElDTUEgIFNvdXRoQSAxNzA4MjAyNC1jb21wcmVzc2VkLnBkZg==-.pdf" target="_blank" rel="noopener" class="article-item">
             <span class="article-body"><span class="article-title">Foreign Trade Policy 2023 &mdash; Salient Features</span><span class="article-meta">SIRC of ICMAI &bull; Aug 2024 &bull; PDF</span></span>
-            <span class="article-arrow">&rarr;</span>
           </a>
-          <a href="https://www.sirmvit.edu/summary-5-day-workshop-ipr/" target="_blank" rel="noopener" class="article-item anim">
-            <span class="article-icon"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 0v12h8V4H6z"/></svg></span>
+          <a href="https://www.sirmvit.edu/summary-5-day-workshop-ipr/" target="_blank" rel="noopener" class="article-item">
             <span class="article-body"><span class="article-title">Ethics in Intellectual Property &amp; Patent Commercialization</span><span class="article-meta">Sir MVIT &bull; Oct 2020</span></span>
-            <span class="article-arrow">&rarr;</span>
           </a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Videos Section -->
-  <section id="videos" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Videos &amp; Lectures</h2>
-        <div class="section-line"></div>
       </div>
-      <div class="videos-grid">
-        <div class="video-card anim">
-          <div class="video-embed">
-            <iframe src="https://www.youtube.com/embed/SCW2_CGrmr0" title="GST in India and its Impact on National Economy — M. G. Kodandaram" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-          </div>
-          <div class="video-info">
-            <h3>GST in India and Its Impact on National Economy</h3>
-            <p>A comprehensive lecture on how India&rsquo;s Goods &amp; Services Tax transformed the indirect tax landscape.</p>
-          </div>
+    </section>
+
+    <!-- Video -->
+    <section id="videos" class="band ink">
+      <div class="wrap video">
+        <div class="video-embed">
+          <iframe src="https://www.youtube.com/embed/SCW2_CGrmr0" title="GST in India and its Impact on National Economy, M. G. Kodandaram" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div>
+          <h2>Videos and lectures</h2>
+          <h3>GST in India and Its Impact on National Economy</h3>
+          <p>A lecture on how India&rsquo;s Goods and Services Tax transformed the indirect tax landscape.</p>
+          <a class="btn ghost" href="https://www.youtube.com/@mgkodandaram" target="_blank" rel="noopener">More on YouTube</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Gallery Section -->
-  <section id="gallery" class="section alt-bg">
-    <div class="container">
-      <div class="section-header unnamed">
-        <div class="section-line"></div>
-      </div>
-      <div class="gallery-grid">
-        <button type="button" class="gallery-item wide anim" data-cap="A lifelong student of the scriptures &mdash; with a volume of the Veda Bhagavan">
-          <img src="images/mgk-veda-bhagavan.jpg" alt="M. G. Kodandaram holding a volume of the Veda Bhagavan" loading="lazy" decoding="async">
-          <span class="gallery-cap">
-            <strong>With a volume of the Veda Bhagavan</strong>
-            <span>Among the books of his study</span>
-          </span>
-        </button>
-        <button type="button" class="gallery-item anim" data-cap="Receiving the Outstanding Faculty of NACIN award from Shri Arun Jaitley, Finance Minister of India, on NACIN&rsquo;s Founding Day, October 2017">
-          <img src="images/fm-award.jpg" alt="M. G. Kodandaram receiving an award from Finance Minister Shri Arun Jaitley" loading="lazy" decoding="async">
-          <span class="gallery-cap">
-            <strong>Honoured by the Finance Minister</strong>
-            <span>Shri Arun Jaitley &middot; Oct 2017</span>
-          </span>
-        </button>
-        <button type="button" class="gallery-item anim" data-cap="Receiving the &lsquo;Privacy Advocate of the Year 2023&rsquo; award at the IDPS 2023 International Privacy Summit">
-          <img src="images/privacy-award-sm.jpg" alt="M. G. Kodandaram receiving the Privacy Advocate of the Year 2023 award" loading="lazy" decoding="async">
-          <span class="gallery-cap">
-            <strong>Privacy Advocate of the Year</strong>
-            <span>IDPS 2023 Privacy Summit</span>
-          </span>
-        </button>
-        <button type="button" class="gallery-item anim" data-cap="At his desk &mdash; four decades on, still writing and teaching">
-          <img src="images/mgk-working-sm.jpg" alt="M. G. Kodandaram working at his desk" loading="lazy" decoding="async">
-          <span class="gallery-cap">
-            <strong>At his desk</strong>
-            <span>Still writing, still teaching</span>
-          </span>
-        </button>
-        <button type="button" class="gallery-item anim" data-cap="At a training workshop">
-          <img src="images/mgk-workshop.jpg" alt="M. G. Kodandaram at a training workshop" loading="lazy" decoding="async">
-          <span class="gallery-cap">
-            <strong>At a workshop</strong>
-            <span>One of 3,126 sessions</span>
-          </span>
-        </button>
-        <button type="button" class="gallery-item anim" data-cap="Addressing a gathering">
-          <img src="images/speaking.jpg" alt="M. G. Kodandaram addressing a gathering" class="focus-top" loading="lazy" decoding="async">
-          <span class="gallery-cap">
-            <strong>Addressing a gathering</strong>
-            <span>On the floor, microphone in hand</span>
-          </span>
-        </button>
-        <button type="button" class="gallery-item anim" data-cap="A familiar smile">
-          <img src="images/mgk-smile.jpg" alt="Portrait of M. G. Kodandaram smiling" loading="lazy" decoding="async">
-          <span class="gallery-cap">
-            <strong>A familiar smile</strong>
-          </span>
-        </button>
-        <button type="button" class="gallery-item anim" data-cap="A candid portrait">
-          <img src="images/mgk-golden-vest-sm.jpg" alt="Candid portrait of M. G. Kodandaram" loading="lazy" decoding="async">
-          <span class="gallery-cap">
-            <strong>A candid portrait</strong>
-          </span>
-        </button>
-        <button type="button" class="gallery-item anim" data-cap="Portrait">
-          <img src="images/mgk-vest-portrait-sm.jpg" alt="Portrait of M. G. Kodandaram" class="focus-face" loading="lazy" decoding="async">
-          <span class="gallery-cap">
-            <strong>Portrait</strong>
-          </span>
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- Lightbox -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">&times;</button>
-    <span class="lightbox-count" id="lightboxCount"></span>
-    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous photo">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
-    </button>
-    <img id="lightboxImg" src="" alt="">
-    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next photo">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
-    </button>
-    <p class="lightbox-cap" id="lightboxCap"></p>
-  </div>
-
-  <!-- Quote Section -->
-  <section class="quote-section">
-    <div class="container">
-      <div class="quote-layout">
-        <div class="quote-photo">
-          <img src="images/mgk-blue-vest-sm.jpg" alt="M. G. Kodandaram" loading="lazy" decoding="async">
+    <!-- Photos: --r is each photo's width divided by its height -->
+    <section id="gallery" class="band">
+      <div class="wrap">
+        <h2>Photos</h2>
+        <div class="gallery">
+          <button type="button" class="photo" style="--r:1.5" data-cap="In conversation"><img src="images/mgk-golden-vest-sm.jpg" alt="M. G. Kodandaram seated at a table in a yellow vest" loading="lazy" decoding="async"></button>
+          <button type="button" class="photo" style="--r:.667" data-cap="Addressing a gathering"><img src="images/speaking.jpg" alt="M. G. Kodandaram speaking into a microphone" loading="lazy" decoding="async"></button>
+          <button type="button" class="photo" style="--r:1.333" data-cap="At his desk"><img src="images/mgk-working-sm.jpg" alt="M. G. Kodandaram working at his desk" loading="lazy" decoding="async"></button>
+          <button type="button" class="photo" style="--r:.823" data-cap="Portrait"><img src="images/mgk-smile.jpg" alt="M. G. Kodandaram smiling, in a blue shirt" loading="lazy" decoding="async"></button>
+          <button type="button" class="photo" style="--r:1.136" data-cap="At a training workshop"><img src="images/mgk-workshop.jpg" alt="M. G. Kodandaram in front of a workshop blackboard" loading="lazy" decoding="async"></button>
+          <button type="button" class="photo" style="--r:.666" data-cap="Portrait"><img src="images/mgk-thumbsup-sm.jpg" alt="M. G. Kodandaram giving a thumbs up" loading="lazy" decoding="async"></button>
+          <button type="button" class="photo" style="--r:.667" data-cap="Portrait"><img src="images/mgk-vest-portrait-sm.jpg" alt="Portrait of M. G. Kodandaram in a dark vest" loading="lazy" decoding="async"></button>
+          <button type="button" class="photo" style="--r:.977" data-cap="Portrait"><img src="images/mgk-blazer-portrait.jpg" alt="Portrait of M. G. Kodandaram in a grey blazer" loading="lazy" decoding="async"></button>
         </div>
-        <blockquote>
-          <p>&ldquo;Knowledge is the most powerful tool for nation building. When we train one officer well, we serve a million citizens better.&rdquo;</p>
-          <cite>&mdash; M. G. Kodandaram</cite>
-        </blockquote>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="section alt-bg">
-    <div class="container">
-      <div class="section-header">
-        <h2 class="section-title">Get in Touch</h2>
-        <div class="section-line"></div>
-        <p class="section-subtitle">For consultations, training inquiries, or to connect</p>
+    <!-- Quote and contact -->
+    <section id="contact" class="closing">
+      <img src="images/mgk-blue-vest-sm.jpg" width="1200" height="998" alt="M. G. Kodandaram at an event, in a blue vest" loading="lazy" decoding="async">
+      <div class="closing-text">
+        <blockquote>&ldquo;Knowledge is the most powerful tool for nation building. When we train one officer well, we serve a million citizens better.&rdquo;</blockquote>
+        <h2>Get in touch</h2>
+        <p>For training, speaking and consultation enquiries, write to <a href="mailto:mgkodandaram@gmail.com">mgkodandaram@gmail.com</a>.</p>
+        <div class="actions">
+          <a class="btn light" href="mailto:mgkodandaram@gmail.com" data-ask aria-haspopup="dialog">Ask a Query</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/kodandaram-m-g/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="https://www.youtube.com/@mgkodandaram" target="_blank" rel="noopener">YouTube</a>
+        </div>
       </div>
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/kodandaram-m-g/" target="_blank" rel="noopener" class="social-link linkedin">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          <span>LinkedIn</span>
-        </a>
-        <a href="https://www.youtube.com/@mgkodandaram" target="_blank" rel="noopener" class="social-link youtube">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-          <span>YouTube</span>
-        </a>
-      </div>
-      <a class="submit-btn contact-ask" href="mailto:mgkodandaram@gmail.com" data-ask aria-haspopup="dialog">Ask a Query</a>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Footer -->
   <footer class="footer">
-    <div class="container">
-      <p class="footer-name">M. G. Kodandaram</p>
-      <p class="footer-role">IRS (Retd.) &bull; Advocate &bull; GST Master Trainer &bull; Author</p>
-      <p class="footer-motto">Learn, Grow, Succeed</p>
-      <div class="footer-line"></div>
-      <p class="footer-copy">&copy; 2026 All rights reserved. Made with love by family.</p>
+    <div class="wrap footer-row">
+      <div>
+        <p class="footer-name">M. G. Kodandaram, IRS</p>
+        <p>Advocate and Consultant. Learn, Grow, Succeed.</p>
+        <p class="footer-copy">&copy; 2027 All rights reserved. Made with love by family.</p>
+      </div>
+      <div class="display" role="group" aria-label="Display settings">
+        <div class="seg" role="group" aria-label="Theme">
+          <button type="button" data-theme="light">Light</button>
+          <button type="button" data-theme="dark">Dark</button>
+          <button type="button" data-theme="auto">Auto</button>
+        </div>
+        <div class="seg" role="group" aria-label="Text size">
+          <button type="button" data-size="small" aria-label="Small text">A&minus;</button>
+          <button type="button" data-size="medium" aria-label="Normal text">A</button>
+          <button type="button" data-size="large" aria-label="Large text">A+</button>
+        </div>
+      </div>
     </div>
   </footer>
 
   <!-- Query pop-up: opened by any element with data-ask, or by visiting index.html#ask -->
   <dialog class="query-dialog" id="queryDialog" aria-labelledby="queryTitle">
-    <button type="button" class="settings-close query-close" id="queryClose" aria-label="Close">&times;</button>
-    <!-- Paste the Web3Forms access key into data-access-key to have queries emailed
-         directly. While it is empty, Send opens the visitor's own email app instead. -->
+    <button type="button" class="query-close" id="queryClose" aria-label="Close">&times;</button>
+    <!-- Paste the Web3Forms access key into data-access-key (on both pages) to have queries
+         emailed directly. While it is empty, Send opens the visitor's own email app instead. -->
     <form class="contact-form" id="queryForm" action="mailto:mgkodandaram@gmail.com" method="POST" enctype="text/plain"
           data-email="mgkodandaram@gmail.com" data-access-key="">
-      <h3 class="query-title" id="queryTitle">Send Me a Query</h3>
-      <p class="query-intro">Have a question on GST, training or a consultation? Write to me here.</p>
+      <h2 id="queryTitle">Send me a query</h2>
+      <p>Have a question on GST, training or a consultation? Write to me here.</p>
       <div class="form-row">
-        <input type="text" name="name" placeholder="Your Name" aria-label="Your name" autocomplete="name" required autofocus>
-        <input type="email" name="email" placeholder="Your Email" aria-label="Your email" autocomplete="email" required>
+        <label>Your name <input type="text" name="name" autocomplete="name" required autofocus></label>
+        <label>Your email <input type="email" name="email" autocomplete="email" required></label>
       </div>
-      <input type="text" name="subject" placeholder="Subject" aria-label="Subject">
-      <textarea name="message" placeholder="Your Query" aria-label="Your query" rows="5" required></textarea>
+      <label>Subject (optional) <input type="text" name="subject"></label>
+      <label>Your query <textarea name="message" rows="5" required></textarea></label>
       <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" aria-hidden="true">
-      <button type="submit" class="submit-btn">Send Query</button>
+      <button type="submit" class="btn submit-btn">Send query</button>
       <p class="form-status" id="queryStatus" role="status" aria-live="polite"></p>
     </form>
   </dialog>
+
+  <!-- Photo viewer -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lb-btn lb-close" id="lightboxClose" aria-label="Close photo">&times;</button>
+    <button class="lb-btn" id="lightboxPrev" aria-label="Previous photo">&lsaquo;</button>
+    <figure><img id="lightboxImg" alt=""><figcaption><span id="lightboxCap"></span> <span id="lightboxCount"></span></figcaption></figure>
+    <button class="lb-btn" id="lightboxNext" aria-label="Next photo">&rsaquo;</button>
+  </div>
 
   <script src="app.js" defer></script>
 </body>
